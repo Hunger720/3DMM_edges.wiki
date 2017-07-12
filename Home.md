@@ -12,7 +12,7 @@ Welcome to the 3DMM_edges wiki!<br>
   - 根据SOP优化shape parameter<br>
   - 更新shape，即更新landmarks的位置<br>
   - 以上三步是线性优化，最后再进行一次非线性优化<br>
-* FitEdges 根据2中得到的三维网格landmarks和图片Canny边缘及图片landmarks优化shape parameter和R，t，s几个参数（Iterated Closest Edge Fitting，ICEF）<br>
+* FitEdges 根据2中得到的三维网格landmarks和图片Canny边缘及图片landmarks优化shape parameter和R，t，s几个参数（_**Iterated Closest Edge Fitting**，**ICEF**_）<br>
   - FitSingleSOP，详细参见步骤2，输入的是landmarks对应点，根据shape parameter初始化shape<br>
   - 找出图像中的边缘像素<br>
   - 迭代执行以下步骤，直至最大迭代次数<br>
